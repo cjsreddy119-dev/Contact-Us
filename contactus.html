@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Us</title>
+    <link rel="stylesheet" href="contactus.css">
+    
+</head>
+<body>
+    <div class="container">
+        <div class="contact-info">
+            <h1>Contact Us</h1>
+            <p>Let us know how we can help.</p>
+        </div>
+        <div class="contact-form">
+            <form id="mainForm">
+                <div class="input-group">
+                    <input type="text" id="name" name="name" placeholder="Name" required />
+                    <input type="email" id="email" name="email" placeholder="Your Email Address" required />
+                </div>
+                <div class="input-group">
+                    <select id="inquiry-type" name="inquiry-type" required>
+                        <option value="">Type of Inquiry</option>
+                        <option value="general">General Inquiry</option>
+                        <option value="support">Support</option>
+                        <option value="sales">Sales</option>
+                    </select>
+                    <input type="text" id="company" name="company" placeholder="Company" />
+                </div>
+                <div class="input-group">
+                    <select id="country" name="country" required>
+                        <option value="india">India</option>
+                        <option value="usa">USA</option>
+                        <option value="uk">UK</option>
+                    </select>
+                </div>
+                <textarea id="message" name="message" rows="5" placeholder="Your Message" required></textarea>
+
+                <div class="privacy-agreement">
+                    <input type="checkbox" id="privacy" name="privacy" required />
+                    <label for="privacy">
+                        By submitting this form, I understand that my data will be processed by WNS (Holdings) Ltd. as indicated above and described in the <a href="#">Privacy Policy</a>.
+                        <span class="required-field">*This is a required field.</span>
+                    </label>
+                </div>
+
+                <div class="recaptcha" id="captchaBox">
+                    <div style="width: 20px; height: 20px; border: 1px solid black" id="tickBox"></div>
+                    <span>I'm not a robot</span>
+                </div>
+                <div class="error" id="captchaError"></div>
+
+                <button type="submit">SUBMIT</button>
+            </form>
+        </div>
+    </div>
+
+   <script src="script.js"></script> 
+</body>
+</html>
